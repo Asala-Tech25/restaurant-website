@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>حجز طاولة</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+     <header>
+        <nav>
+            <a href="index.html"> الرئيسية </a>
+            <a href="menu.html"> قائمة الطعام </a>
+            <a href="order.html"> الطلبات </a>
+            <a href="reserve.html"> حجز طاولة </a>
+         <a href="contactwe.html"> تواصل معنا </a>
+
+        </nav>
+    </header>
+
+    <main class="container">
+        <div class="user-data">
+            <h3 class="user-data">احجز طاولتك</h3>
+            <section class="user-data">    
+            <h4>نضمن لك تجربة طعام استثنائية </h4>
+            <form action="#" method="POST" onsubmit="reservetable(event)" >
+                <div class="form-group">
+                    <label for="name">الاسم:</label>
+                    <input type="text" id="nametable" name="name" required placeholder="الاسم بالكامل">
+                </div>
+                
+                <div class="form-group">
+                    <label for="date">تاريخ الحجز :</label>
+                    <input type="date" id="data" name="date" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="time">الوقت :</label>
+                    <input type="time" id="time" name="time" required>
+                </div>
+
+                <section id="sel">
+                    <select id="guests" name="guests" required>
+                        <option value="" disabled selected>عدد الأشخاص</option>
+                        <option value="1">شخص واحد</option>
+                        <option value="2">شخصان</option>
+                        <option value="3">3 أشخاص</option>
+                        <option value="4">4 أشخاص</option>
+                        <option value="5">5+ أشخاص</option>
+                    </select>
+                </section>
+                 <div class="action-button">
+                <button type="submit" >احجز الآن</button>
+                 </div>
+                 </form>
+                 </section>
+                 
+        </div>
+        <div id="table">
+            
+        </div>
+    </main>
+    <footer>
+        <p>&copy; 2025 مطعم النكهة الاصلية. جميع الحقوق محفوظة.</p>
+    </footer>
+ <script src="javascript/java.js"></script>
+  <script>
+    const today= new Date();
+    const yyyy=today.getFullYear();
+    const mm=String(today.getMonth()+1).padStart(2,'0');
+    const dd=String(today.getDate()).padStart(2,'0');
+    const formattedToday=`${yyyy}-${mm}-${dd}`;
+    document.getElementById("data").setAttribute("min",formattedToday);
+ </script>
+</body>
+</html>

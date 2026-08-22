@@ -1,0 +1,355 @@
+
+header {
+    background:linear-gradient(90deg,#d35400,#e65c00);
+  /* background-color: #d35400;*/
+    color:white;
+  padding: 1rem 0;
+ text-align: center;
+    position: fixed;
+   top: 0;
+   width: 100%;
+    box-shadow: rgba(10, 10, 10, 0.2);
+}
+nav  {
+    padding: 10px;
+    margin: 0;
+    display: flex;
+  justify-content: center;
+
+}
+nav a {
+    color:white;
+    padding: 5px;
+    margin:0 15px;
+    text-decoration:none;
+  font-weight: bold;
+  font-size: 20px;
+cursor: pointer;
+}
+nav a:hover {
+color: rgb(48, 5, 5);
+}
+
+main{
+ padding: 20px;
+ margin-top: 80px;
+ /* background-color:whitesmoke;*/
+
+}
+h1{
+    color: red;
+text-shadow: 0 0 4px rgba(0, 0, 0, 0.7);
+ font-size:30px;
+ font-weight: bold;
+  font-family:'Arial', sans-serif;
+  text-align: center;
+
+}
+section{
+    padding: 20px 20px;
+    margin: 10px;
+ text-align: center;
+
+/* display: flex;
+justify-content: center;
+gap: 20px;
+flex-wrap: wrap;*/
+  /* background-color: rgb(255, 251, 0);*/
+
+}
+
+section >div{
+display:inline-block;
+/* text-align: center;*/
+ border-radius: 15px;
+
+
+}
+.menu-item{
+    width: 220px;
+     margin: 20px ;
+    vertical-align: top;
+ transition: transform 0.3s ease, box-shadow 0.3s;
+
+/*border-radius: 15px;*/
+
+/*background-color: #df5505ef;*/
+display:inline-block;
+
+}
+.menu-item:hover{ 
+    
+  transform:scale(1.15);
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.2); 
+ 
+
+}
+
+.menu-item img{
+    width:100%;
+    height: 180px;
+   /*object-fit: cover;*/
+    border-radius: 15px;
+box-shadow: 5px 5px 10px rgba(15, 15, 15, 0.3);
+
+}
+
+.menu-item button{
+    background-color: #ff9800; 
+    color: rgb(241, 239, 239);
+    font-weight: bold;
+    font-size: 0.9em;
+    padding: 8px 12px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+ transition: background-color 0.3s ;
+margin-top: 10px;
+ vertical-align:bottom;
+}
+
+.menu-item button:hover {
+    background-color: #e65c00;
+     transform: scale(1.05);
+
+}
+
+/*تنسيق صفحة تواصل بنا */
+#contact{
+    border-radius: 15px;
+   background-color: #faf1f1;
+
+
+
+}
+#contact h1{
+color: #020202;
+font-size: 40px;
+font-family:Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+}
+#contact p:first-of-type{
+  font-size: 30px;
+  font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+
+
+}
+.contact-info {
+   background-color: #faf1f1;
+
+ margin-top: 30px;
+}
+
+.contact-info h2 {
+    color: #333;
+    font-weight: bold;
+     margin-bottom: 10px;
+      font-size:x-large;
+font-family:'Courier New', Courier, monospace;
+text-shadow: 0 0 4px rgba(0, 0, 0, 0.4);
+
+}
+
+.contact-info p {
+    font-size:x-large;
+   margin-bottom: 10px;
+color: black;
+
+}
+
+/* تنسيقات الوجبات التي نجلبها لداخل صفحة الطلبات
+*/
+#selectmeals{
+    border-radius: 10px;
+  border: 1px solid #faf1f1;
+  padding: 6px;
+margin: 12px ;
+
+
+}
+
+.order-item{
+  border: 1px solid #ccc;
+  text-align: center;
+  border-radius: 10px;
+  padding: 10px;
+  width: 220px;
+ margin: 20px ;
+ display:inline-block;
+
+}
+.order-item img{
+  width: 100%;
+ height: 180px;
+
+border-radius: 10px;
+}
+
+.remove-btn {
+      background-color:red;
+     font-weight: bold;
+    font-size: 0.9em;
+      color: white;
+      border: none;
+      padding: 5px 10px;
+      cursor: pointer;
+      margin-top: 5px;
+      border-radius: 10px;
+ transition: background-color 0.3s ;
+
+    }
+.remove-btn:hover {
+    background-color:darkred;
+    transform: scale(1.05);
+}
+
+/*تنسيق جدول بيانات الحجز في صفحة احجز طاولة*/
+
+.table_info{
+    border-collapse: collapse;
+    text-align: center;
+    width:100%;
+    margin-top: 20px;
+}
+.table_info th, .table_info td{
+
+    border: 1px solid #000;
+padding: 8px;
+}
+.table_info th{
+background-color:rgb(187, 21, 85);
+color:white;
+font-size: x-large;
+font-weight: bold;
+}
+.table_info td{
+   font-size: large;
+font-weight: bold; 
+}
+.titel{
+    margin-top: 20px;
+    color: #000;
+    text-align: center;
+    font-size: x-large;
+font-weight: bold;
+}
+#but_del_row{
+    background-color: #85175a;
+    color: white;
+    border: none;
+    border-radius: 15px;
+    padding: 8px 10px;
+    cursor:pointer;
+    font-weight: bold;
+    font-size: 0.9em;
+
+}
+#but_del_row:hover{
+background-color: #994557;
+
+
+}
+
+
+
+
+/* --- قسم إدخال البيانات --- */
+.user-data h3,.user-data h4{
+
+text-align: center;
+    color: rgb(199, 20, 14);
+    border-bottom: 2px solid #eee;
+    padding-bottom: 10px;
+    margin-bottom: 20px;
+font-weight: bold;
+font-size: x-large;
+}
+
+
+.user-data h2 {
+    text-align: center;
+    color: tomato;
+    border-bottom: 2px solid #eee;
+    padding-bottom: 10px;
+    margin-bottom: 20px;
+}
+
+.form-group {
+    margin-bottom: 15px;
+}
+
+.form-group label {
+    text-align: right;
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+.form-group input {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-sizing: border-box; 
+}
+
+/* --- زر الإرسال --- */
+.action-button {
+    text-align: center;
+    margin-top: 25px;
+}
+
+.action-button button {
+    background-color: #e74c3c;
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 5px;
+    font-size: 1.1em;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.action-button button:hover {
+    background-color: #c0392b;
+}
+#sel{
+    text-align: right;
+}
+
+select{
+    width: 200px;
+    height: 40px;
+    font-size: 16px;
+    font-weight: bold;
+    background-color: rgba(202, 150, 137, 0.623);
+    border-radius: 30px;
+    cursor: pointer;
+}
+select:hover{
+    background-color: #c27b73;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+footer {
+    text-align: center;
+    font-size: 15px;
+    font-weight: bold;
+    padding: 20px;
+    background-color: #333;
+    color: #fff;
+    margin-top: 10px;
+    border-radius: 0 0 8px 8px;
+}
